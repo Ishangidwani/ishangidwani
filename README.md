@@ -69,6 +69,10 @@
 
 ![Activity Graph](https://raw.githubusercontent.com/ishangidwani/ishangidwani/output/activity-graph.svg)
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ishangidwani&theme=tokyonight" alt="Ishan's GitHub Streak" width="48%" />
+</p>
+
 ---
 
 *“AI speeds up development 3x, but senior engineering judgment ensures it never breaks production.”*
